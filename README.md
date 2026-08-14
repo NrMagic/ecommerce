@@ -26,14 +26,48 @@ O objetivo é demonstrar habilidades em **back-end, front-end e banco de dados**
 
 ## 📂 Estrutura do Projeto
 
+<pre>
 ecommerce/
-├── backend/          # Código Java (Spring Boot)
+├── backend/                        # Código Java (Spring Boot)
 │    ├── src/main/java/com/ecommerce
-│    │     ├── controller
-│    │     ├── service
-│    │     ├── repository
-│    │     └── model
-│    └── resources/application.properties
-├── frontend/         # HTML, CSS, JS
-├── database/         # Scripts SQL (criação de tabelas)
-└── README.md         # Documentação do projeto
+│    │     ├── controller/          # Controladores REST (endpoints da API)
+│    │     ├── service/             # Regras de negócio
+│    │     ├── repository/          # Interfaces JPA para acesso ao banco
+│    │     └── model/               # Entidades (Usuário, Produto, Pedido)
+│    └── src/main/resources/
+│          ├── application.properties # Configuração do banco e Hibernate
+│          └── static/              # Arquivos estáticos (se necessário)
+│
+├── frontend/                       # Interface web
+│    ├── index.html                 # Página inicial
+│    ├── css/                       # Estilos
+│    └── js/                        # Scripts
+│
+├── database/                       # Scripts SQL
+│    ├── schema.sql                 # Criação das tabelas
+│    └── data.sql                   # Dados iniciais (opcional)
+│
+└── README.md                       # Documentação do projeto     
+</pre>
+
+<details>
+  <summary>Partes ocultas</summary>
+
+  ├── backend/src/main/java/com/ecommerce/controller  
+  ├── backend/src/main/java/com/ecommerce/service  
+  ├── backend/src/main/java/com/ecommerce/repository  
+  ├── backend/src/main/java/com/ecommerce/model  
+
+</details>
+
+# 🌍 Autor  
+
+## 👤 Wallas Martins  
+🎓 Estudante de Desenvolvimento de Sistemas  
+🔗 [LinkedIn](ca://s?q=Abrir_LinkedIn_de_Wallas_Martins) | [GitHub](ca://s?q=Abrir_GitHub_de_Wallas_Martins)  
+
+---
+
+✨ *“A tecnologia move o mundo — e eu quero fazer parte dessa evolução.”*
+
+ 
